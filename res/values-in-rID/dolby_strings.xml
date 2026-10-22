@@ -126,10 +126,10 @@
     <string name="dolby_balanced">Balanced</string>
     <string name="dolby_warm">Warm</string>
     <string name="dolby_detailed">Detailed</string>
-    <string name="dolby_ieq_off_summary">Use the current profile without intelligent EQ.</string>
-    <string name="dolby_ieq_detailed_summary">Bring out subtle details and clarity.</string>
-    <string name="dolby_ieq_balanced_summary">Keep lows, mids, and highs in balance.</string>
-    <string name="dolby_ieq_warm_summary">Give your sound a softer, warmer character.</string>
+    <string name="dolby_ieq_off_summary">Gunakan profil saat ini tanpa equalizer cerdas.</string>
+    <string name="dolby_ieq_detailed_summary">Tampilkan detail halus dan kejernihan.</string>
+    <string name="dolby_ieq_balanced_summary">Jaga keseimbangan nada rendah, menengah, dan tinggi.</string>
+    <string name="dolby_ieq_warm_summary">Beri suara Anda karakter yang lebih lembut dan hangat.</string>
     <!-- Per-App Audio Profiles -->
     <string name="dolby_app_profiles_title">Per-App Audio Profiles</string>
     <string name="dolby_app_profiles_desc">Assign different audio profiles to individual apps for optimized sound based on content type</string>
