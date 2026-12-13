@@ -4,6 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Sidebar -->
     <string name="sidebar_enable">使用侧边栏</string>
     <string name="sidebar_label">侧边栏</string>
     <string name="sidebar_summary">快速打开小窗化应用</string>
@@ -16,17 +17,21 @@
     <string name="sidebar_auto_enable_selected_apps_summary">配置的应用启动时自动显示侧边栏</string>
     <string name="sidebar_per_app_config">配置应用</string>
     <string name="sidebar_per_app_config_summary">选择自动启用侧边栏的应用</string>
+    <!-- Sidebar customization -->
     <string name="sidebar_customization_title">侧边栏自定义</string>
+    <!-- Sections -->
     <string name="sidebar_section_slider">滑块设置</string>
     <string name="sidebar_section_layout">布局设置</string>
     <string name="sidebar_section_visual">视觉效果</string>
     <string name="sidebar_section_miscellaneous">其它</string>
+    <!-- Slider settings -->
     <string name="sidebar_transparency_value">滑块透明度: %1$.2f</string>
     <string name="sidebar_length_value">滑块长度: %1$d</string>
     <string name="sidebar_width_value">滑块宽度: %1$d</string>
     <string name="sidebar_position_label">滑块位置</string>
     <string name="sidebar_left">屏幕左侧</string>
     <string name="sidebar_right">屏幕右侧</string>
+    <!-- Layout settings -->
     <plurals name="sidebar_columns_value">
         <item quantity="other">%1$d列</item>
     </plurals>
@@ -38,8 +43,10 @@
     <string name="sidebar_corner_radius_value">拐角弧度: %1$d dp</string>
     <string name="sidebar_bg_transparency_value">背景不透明度: %1$.2f</string>
     <string name="sidebar_reset_defaults">重置为默认设置</string>
+    <!-- Visual effects -->
     <string name="sidebar_drop_shadow_title">阴影</string>
     <string name="sidebar_drop_shadow_summary">为侧边栏添加阴影效果</string>
+    <!-- Miscellaneous -->
     <string name="sidebar_tap_to_open_title">点击打开抽屉</string>
     <string name="sidebar_tap_to_open_summary">点击滑块即可打开侧边栏抽屉</string>
     <string name="sidebar_swipe_to_open_title">滑动打开抽屉</string>

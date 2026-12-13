@@ -4,6 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Sidebar -->
     <string name="sidebar_enable">Seitenleiste verwenden</string>
     <string name="sidebar_label">Seitenleiste</string>
     <string name="sidebar_summary">Schnellstart von Apps in einem schwebenden Fenster</string>
@@ -16,17 +17,21 @@
     <string name="sidebar_auto_enable_selected_apps_summary">Seitenleiste automatisch anzeigen, wenn konfigurierte Apps gestartet werden</string>
     <string name="sidebar_per_app_config">Apps konfigurieren</string>
     <string name="sidebar_per_app_config_summary">Apps auswählen, die die Seitenleiste automatisch aktivieren sollen</string>
+    <!-- Sidebar customization -->
     <string name="sidebar_customization_title">Seitenleistenanpassung</string>
+    <!-- Sections -->
     <string name="sidebar_section_slider">Slider-Einstellungen</string>
     <string name="sidebar_section_layout">Layout-Einstellungen</string>
     <string name="sidebar_section_visual">Visuelle Effekte</string>
     <string name="sidebar_section_miscellaneous">Sonstiges</string>
+    <!-- Slider settings -->
     <string name="sidebar_transparency_value">Slidertransparenz: %1$.2f</string>
     <string name="sidebar_length_value">Sliderlänge: %1$d</string>
     <string name="sidebar_width_value">Sliderbreite: %1$d</string>
     <string name="sidebar_position_label">Sliderposition</string>
     <string name="sidebar_left">Links</string>
     <string name="sidebar_right">Rechts</string>
+    <!-- Layout settings -->
     <plurals name="sidebar_columns_value">
         <item quantity="one">%1$d Spalte</item>
         <item quantity="other">%1$d Spalten</item>
@@ -39,8 +44,10 @@
     <string name="sidebar_corner_radius_value">Eckenradius: %1$d dp</string>
     <string name="sidebar_bg_transparency_value">Hintergrundtransparenz: %1$.2f</string>
     <string name="sidebar_reset_defaults">Auf Standardwerte zurücksetzen</string>
+    <!-- Visual effects -->
     <string name="sidebar_drop_shadow_title">Schatteneffekt</string>
     <string name="sidebar_drop_shadow_summary">Schatteneffekt in Seitenleiste</string>
+    <!-- Miscellaneous -->
     <string name="sidebar_tap_to_open_title">Menü durch Antippen öffnen</string>
     <string name="sidebar_tap_to_open_summary">Öffnet die Seitenleiste beim Antippen des Schiebereglers</string>
     <string name="sidebar_swipe_to_open_title">Menü durch Wischen öffnen</string>

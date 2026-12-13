@@ -4,6 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Sidebar -->
     <string name="sidebar_enable">Використовувати бічну панель</string>
     <string name="sidebar_label">Бічна панель</string>
     <string name="sidebar_summary">Швидко відкривати застосунки у пливучому вікні</string>
@@ -16,17 +17,21 @@
     <string name="sidebar_auto_enable_selected_apps_summary">Автоматично показувати бічну панель під час запуску налаштованих додатків</string>
     <string name="sidebar_per_app_config">Налаштування додатків</string>
     <string name="sidebar_per_app_config_summary">Виберіть програми, що повинні автоматично вмикати бічну панель</string>
+    <!-- Sidebar customization -->
     <string name="sidebar_customization_title">Налаштування бічної панелі</string>
+    <!-- Sections -->
     <string name="sidebar_section_slider">Налаштування слайдера</string>
     <string name="sidebar_section_layout">Налаштування вигляду</string>
     <string name="sidebar_section_visual">Візуальні ефекти</string>
     <string name="sidebar_section_miscellaneous">Різне</string>
+    <!-- Slider settings -->
     <string name="sidebar_transparency_value">Прозорість слайдера: %1$.2f</string>
     <string name="sidebar_length_value">Довжина слайдера: %1$d</string>
     <string name="sidebar_width_value">Ширина слайдера: %1$d</string>
     <string name="sidebar_position_label">Позиція слайдера</string>
     <string name="sidebar_left">Зліва</string>
     <string name="sidebar_right">Праворуч</string>
+    <!-- Layout settings -->
     <plurals name="sidebar_columns_value">
         <item quantity="one">%1$d стовпця</item>
         <item quantity="few">%1$d стовпця</item>
@@ -41,8 +46,10 @@
     <string name="sidebar_corner_radius_value">Радіус кута: %1$d dp</string>
     <string name="sidebar_bg_transparency_value">Прозорість фону: %1$.2f</string>
     <string name="sidebar_reset_defaults">Відновити параметри за замовчуванням</string>
+    <!-- Visual effects -->
     <string name="sidebar_drop_shadow_title">З тінню</string>
     <string name="sidebar_drop_shadow_summary">Додати тіньовий ефект до бічної панелі</string>
+    <!-- Miscellaneous -->
     <string name="sidebar_tap_to_open_title">Відкрити меню при торканні</string>
     <string name="sidebar_tap_to_open_summary">Відкрити бічну панель, коли повзунок натиснуто</string>
     <string name="sidebar_swipe_to_open_title">Відкривати панель під час свайпу</string>

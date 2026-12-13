@@ -4,6 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Sidebar -->
     <string name="sidebar_enable">Gunakan Bilah Sisi</string>
     <string name="sidebar_label">Bilah Sisi</string>
     <string name="sidebar_summary">Buka aplikasi dengan cepat di jendela mengambang</string>
@@ -16,30 +17,36 @@
     <string name="sidebar_auto_enable_selected_apps_summary">Tampilkan bilah sisi secara otomatis saat aplikasi yang di konfigurasi diluncurkan</string>
     <string name="sidebar_per_app_config">Konfigurasi aplikasi</string>
     <string name="sidebar_per_app_config_summary">Pilih aplikasi yang seharusnya mengaktifkan bilah sisi secara otomatis</string>
+    <!-- Sidebar customization -->
     <string name="sidebar_customization_title">Atur bilah sisi</string>
-    <string name="sidebar_section_slider"></string>
+    <!-- Sections -->
+    <string name="sidebar_section_slider">Slider settings</string>
     <string name="sidebar_section_layout">Pengaturan tata letak</string>
     <string name="sidebar_section_visual">Efek visual</string>
     <string name="sidebar_section_miscellaneous">Lain-lain</string>
+    <!-- Slider settings -->
     <string name="sidebar_transparency_value">Bilah geser tembus pandang: %1$.2f</string>
     <string name="sidebar_length_value">Panjang bilah geser: %1$d</string>
     <string name="sidebar_width_value">Lebar bilah geser: %1$d</string>
     <string name="sidebar_position_label">Posisi bilah geser</string>
     <string name="sidebar_left">Kiri</string>
     <string name="sidebar_right">Kanan</string>
+    <!-- Layout settings -->
     <plurals name="sidebar_columns_value">
         <item quantity="other">%1$d kolom</item>
     </plurals>
     <string name="sidebar_icon_size_value">Ukuran: %1$d</string>
     <string name="sidebar_icon_padding_value">Pengisi: %1$d</string>
-    <string name="sidebar_icon_padding_summary"></string>
+    <string name="sidebar_icon_padding_summary">Space around each icon</string>
     <string name="sidebar_column_spacing_value">Jarak kolom: %1$d</string>
     <string name="sidebar_column_spacing_summary">Ruang antar kolom</string>
     <string name="sidebar_corner_radius_value">Radius sudut:%1$d</string>
     <string name="sidebar_bg_transparency_value">Latar belakang transparan: %1$.2f</string>
     <string name="sidebar_reset_defaults">Atur ulang ke awal</string>
+    <!-- Visual effects -->
     <string name="sidebar_drop_shadow_title">Bayangan jatuh</string>
     <string name="sidebar_drop_shadow_summary">Tambahkan efek bayangan ke bilah sisi</string>
+    <!-- Miscellaneous -->
     <string name="sidebar_tap_to_open_title">Ketuk untuk membuka laci</string>
     <string name="sidebar_tap_to_open_summary">Buka bilah sisi laci ketika bilah geser diketuk</string>
     <string name="sidebar_swipe_to_open_title">Geser untuk membuka laci</string>

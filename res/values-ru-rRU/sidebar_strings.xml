@@ -4,6 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Sidebar -->
     <string name="sidebar_enable">Использовать панель</string>
     <string name="sidebar_label">Боковая панель</string>
     <string name="sidebar_summary">Быстрый запуск приложений из всплывающей панели</string>
@@ -16,17 +17,21 @@
     <string name="sidebar_auto_enable_selected_apps_summary">Автоматическое отображение боковой панели при запуске выбранного приложения</string>
     <string name="sidebar_per_app_config">Настройка приложений</string>
     <string name="sidebar_per_app_config_summary">Выберите приложения, которые должны автоматически включать боковую панель</string>
+    <!-- Sidebar customization -->
     <string name="sidebar_customization_title">Настройки панели</string>
+    <!-- Sections -->
     <string name="sidebar_section_slider">Настройка полосы вызова</string>
     <string name="sidebar_section_layout">Настройки расположения</string>
     <string name="sidebar_section_visual">Визуальные настройки</string>
     <string name="sidebar_section_miscellaneous">Прочее</string>
+    <!-- Slider settings -->
     <string name="sidebar_transparency_value">Прозрачность полосы: %1$.2f</string>
     <string name="sidebar_length_value">Ширина полосы: %1$d</string>
     <string name="sidebar_width_value">Ширина полосы: %1$d</string>
     <string name="sidebar_position_label">Расположение полосы</string>
     <string name="sidebar_left">Справа</string>
     <string name="sidebar_right">Слева</string>
+    <!-- Layout settings -->
     <plurals name="sidebar_columns_value">
         <item quantity="one">%1$d столбец</item>
         <item quantity="few">%1$d столбца</item>
@@ -41,8 +46,10 @@
     <string name="sidebar_corner_radius_value">Закругление угла: %1$d dp</string>
     <string name="sidebar_bg_transparency_value">Прозрачность фона: %1$.2f</string>
     <string name="sidebar_reset_defaults">Сбросить по умолчанию</string>
+    <!-- Visual effects -->
     <string name="sidebar_drop_shadow_title">Отбрасывать тень</string>
     <string name="sidebar_drop_shadow_summary">Добавить тень боковой панели</string>
+    <!-- Miscellaneous -->
     <string name="sidebar_tap_to_open_title">Открывать панель нажатием</string>
     <string name="sidebar_tap_to_open_summary">Открывать боковую панель нажатием на полосу</string>
     <string name="sidebar_swipe_to_open_title">Открывать панель смахиванием</string>

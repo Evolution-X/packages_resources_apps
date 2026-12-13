@@ -4,6 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Sidebar -->
     <string name="sidebar_enable">Usar Barra lateral</string>
     <string name="sidebar_label">Barra lateral</string>
     <string name="sidebar_summary">Abrir aplicações rapidamente numa janela flutuante</string>
@@ -16,17 +17,21 @@
     <string name="sidebar_auto_enable_selected_apps_summary">Mostrar automaticamente a barra lateral quando aplicações configuradas são iniciadas</string>
     <string name="sidebar_per_app_config">Configurar aplicações</string>
     <string name="sidebar_per_app_config_summary">Selecionar aplicações que devem ativar a barra lateral automaticamente</string>
+    <!-- Sidebar customization -->
     <string name="sidebar_customization_title">Personalização da barra lateral</string>
+    <!-- Sections -->
     <string name="sidebar_section_slider">Configurações do controle deslizante</string>
     <string name="sidebar_section_layout">Configurações do Layout</string>
     <string name="sidebar_section_visual">Efeitos visuais</string>
     <string name="sidebar_section_miscellaneous">Diversos</string>
+    <!-- Slider settings -->
     <string name="sidebar_transparency_value">Transparência do controle deslizante: %1$.2f</string>
     <string name="sidebar_length_value">Largura do controle deslizante: %1$d</string>
     <string name="sidebar_width_value">Largura do controle deslizante: %1$d</string>
     <string name="sidebar_position_label">Posição do controle deslizante</string>
     <string name="sidebar_left">Esquerda</string>
     <string name="sidebar_right">Direita</string>
+    <!-- Layout settings -->
     <plurals name="sidebar_columns_value">
         <item quantity="one">%1$d coluna</item>
         <item quantity="other">%1$d colunas</item>
@@ -39,8 +44,10 @@
     <string name="sidebar_corner_radius_value">Raio dos cantos: %1$d dp</string>
     <string name="sidebar_bg_transparency_value">Transparência de fundo: %1$.2f</string>
     <string name="sidebar_reset_defaults">Restaurar padrões</string>
+    <!-- Visual effects -->
     <string name="sidebar_drop_shadow_title">Sombra projetada</string>
     <string name="sidebar_drop_shadow_summary">Adiciona efeito de sombra à barra lateral</string>
+    <!-- Miscellaneous -->
     <string name="sidebar_tap_to_open_title">Abrir gaveta ao tocar</string>
     <string name="sidebar_tap_to_open_summary">Abrir a gaveta de barra lateral após tocar no controle deslizante</string>
     <string name="sidebar_swipe_to_open_title">Abrir gaveta ao deslizar</string>

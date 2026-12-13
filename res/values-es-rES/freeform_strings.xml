@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- LMOFreeform -->
+    <string name="freeform_pin">Anclar</string>
+    <string name="freeform_maximize">Maximizar</string>
+    <string name="freeform_screenshot">Captura de pantalla</string>
+    <string name="freeform_app_info">Información de la aplicación</string>
+    <string name="freeform_restart_app">Reiniciar aplicación</string>
+    <string name="freeform_force_close">Forzar cierre</string>
+</resources>

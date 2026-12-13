@@ -4,6 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Sidebar -->
     <string name="sidebar_enable">サイドバーを使用</string>
     <string name="sidebar_label">サイドバー</string>
     <string name="sidebar_summary">フローティングウィンドウでアプリをすばやく開く</string>
@@ -16,17 +17,21 @@
     <string name="sidebar_auto_enable_selected_apps_summary">アプリの起動時にサイドバーを自動的に表示する</string>
     <string name="sidebar_per_app_config">アプリの設定</string>
     <string name="sidebar_per_app_config_summary">サイドバーを自動的に有効にするアプリを選択</string>
+    <!-- Sidebar customization -->
     <string name="sidebar_customization_title">サイドバーのカスタマイズ</string>
+    <!-- Sections -->
     <string name="sidebar_section_slider">スライダー設定</string>
     <string name="sidebar_section_layout">レイアウト設定</string>
     <string name="sidebar_section_visual">視覚効果</string>
     <string name="sidebar_section_miscellaneous">その他</string>
+    <!-- Slider settings -->
     <string name="sidebar_transparency_value">スライダーの透明度: %1$.2f</string>
     <string name="sidebar_length_value">スライダーの長さ: %1$d</string>
     <string name="sidebar_width_value">スライダー幅: %1$d</string>
     <string name="sidebar_position_label">スライダーの位置</string>
     <string name="sidebar_left">左</string>
     <string name="sidebar_right">右</string>
+    <!-- Layout settings -->
     <plurals name="sidebar_columns_value">
         <item quantity="other">%1$d 列</item>
     </plurals>
@@ -38,8 +43,10 @@
     <string name="sidebar_corner_radius_value">角の半径: %1$d dp</string>
     <string name="sidebar_bg_transparency_value">背景の透明度:%1$.2f</string>
     <string name="sidebar_reset_defaults">標準設定にリセット</string>
+    <!-- Visual effects -->
     <string name="sidebar_drop_shadow_title">影をつける</string>
     <string name="sidebar_drop_shadow_summary">サイドバーに影効果を追加</string>
+    <!-- Miscellaneous -->
     <string name="sidebar_tap_to_open_title">タップでドロワーを開く</string>
     <string name="sidebar_tap_to_open_summary">スライダーがタップされたときにサイドバーのドロワーを開く</string>
     <string name="sidebar_swipe_to_open_title">スワイプでドロワーを開く</string>

@@ -4,6 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Sidebar -->
     <string name="sidebar_enable">Usa Sidebar</string>
     <string name="sidebar_label">Sidebar</string>
     <string name="sidebar_summary">Apri rapidamente le app in una finestra fluttuante</string>
@@ -16,17 +17,21 @@
     <string name="sidebar_auto_enable_selected_apps_summary">Mostra automaticamente la sidebar quando le app configurate vengono lanciate</string>
     <string name="sidebar_per_app_config">Configura applicazioni</string>
     <string name="sidebar_per_app_config_summary">Seleziona app che dovrebbero abilitare automaticamente la sidebar</string>
+    <!-- Sidebar customization -->
     <string name="sidebar_customization_title">Personalizzazioni sidebar</string>
+    <!-- Sections -->
     <string name="sidebar_section_slider">Impostazioni slider</string>
     <string name="sidebar_section_layout">Impostazioni layout</string>
     <string name="sidebar_section_visual">Effetti visivi</string>
     <string name="sidebar_section_miscellaneous">Varie</string>
+    <!-- Slider settings -->
     <string name="sidebar_transparency_value">Trasparenza del cursore: %1$.2f</string>
     <string name="sidebar_length_value">Lunghezza selettore: %1$d</string>
     <string name="sidebar_width_value">Larghezza selettore: %1$d</string>
     <string name="sidebar_position_label">Posizione del cursore</string>
     <string name="sidebar_left">Sinistra</string>
     <string name="sidebar_right">Destra</string>
+    <!-- Layout settings -->
     <plurals name="sidebar_columns_value">
         <item quantity="one">%1$d colonna</item>
         <item quantity="other">%1$d colonne</item>
@@ -39,8 +44,10 @@
     <string name="sidebar_corner_radius_value">Raggio angolo: %1$d dp</string>
     <string name="sidebar_bg_transparency_value">Trasparenza dello sfondo: %1$.2f</string>
     <string name="sidebar_reset_defaults">Ripristina impostazioni predefinite</string>
+    <!-- Visual effects -->
     <string name="sidebar_drop_shadow_title">Ombreggiatura</string>
     <string name="sidebar_drop_shadow_summary">Aggiungi effetto ombra alla barra laterale</string>
+    <!-- Miscellaneous -->
     <string name="sidebar_tap_to_open_title">Apri il drawer al tocco</string>
     <string name="sidebar_tap_to_open_summary">Apri il pannello laterale quando il selettore viene toccato</string>
     <string name="sidebar_swipe_to_open_title">Apri pannello allo scorrimento</string>
