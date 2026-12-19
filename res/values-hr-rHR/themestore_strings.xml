@@ -151,4 +151,7 @@
 
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">Stil ikone Wi-Fi-ja</string>
+
+    <!-- Icon packs -->
+    <string name="themestore_iconpack_title">Paket ikona</string>
 </resources>

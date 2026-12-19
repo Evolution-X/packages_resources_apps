@@ -182,4 +182,9 @@
     <string name="themestore_wifi_title">Wi-Fi icon style</string>
     <string name="themestore_wifi_current">Current Wi-Fi icons</string>
     <string name="themestore_wifi_footer">Wi-Fi icon styles change the Wi-Fi signal icons in the status bar and quick settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed style to remove it.</string>
+
+    <!-- Icon packs -->
+    <string name="themestore_iconpack_title">Icon pack</string>
+    <string name="themestore_iconpack_current">Current icon pack</string>
+    <string name="themestore_iconpack_footer">Icon packs change the system icons in quick settings, the status bar and Settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed pack to remove it.</string>
 </resources>

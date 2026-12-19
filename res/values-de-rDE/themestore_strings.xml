@@ -149,4 +149,7 @@
 
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">Stil des WLAN-Empfangssymbols</string>
+
+    <!-- Icon packs -->
+    <string name="themestore_iconpack_title">Symbolpaket</string>
 </resources>

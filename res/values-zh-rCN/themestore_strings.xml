@@ -147,4 +147,7 @@
 
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">WiFi 图标样式</string>
+
+    <!-- Icon packs -->
+    <string name="themestore_iconpack_title">图标包</string>
 </resources>

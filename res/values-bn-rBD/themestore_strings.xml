@@ -149,4 +149,7 @@
 
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">ওয়াই ফাই আইকন স্টাইল</string>
+
+    <!-- Icon packs -->
+    <string name="themestore_iconpack_title">আইকন প্যাক</string>
 </resources>

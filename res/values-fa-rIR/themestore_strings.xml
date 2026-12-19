@@ -149,4 +149,7 @@
 
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">سبک آیکون وایفای</string>
+
+    <!-- Icon packs -->
+    <string name="themestore_iconpack_title">بسته آیکون ها</string>
 </resources>

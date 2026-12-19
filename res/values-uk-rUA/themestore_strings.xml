@@ -153,4 +153,7 @@
 
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">Стиль іконок Wi-Fi</string>
+
+    <!-- Icon packs -->
+    <string name="themestore_iconpack_title">Набір іконок</string>
 </resources>

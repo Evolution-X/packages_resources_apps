@@ -149,4 +149,7 @@
 
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">Wifi ikon stili</string>
+
+    <!-- Icon packs -->
+    <string name="themestore_iconpack_title">İkon paketi</string>
 </resources>

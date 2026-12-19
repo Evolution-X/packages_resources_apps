@@ -153,4 +153,7 @@
 
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">Styl ikony Wi‑Fi</string>
+
+    <!-- Icon packs -->
+    <string name="themestore_iconpack_title">Balíček ikon</string>
 </resources>

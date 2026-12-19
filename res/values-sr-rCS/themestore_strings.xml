@@ -151,4 +151,7 @@
 
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">Izgled ikone WiFi signala</string>
+
+    <!-- Icon packs -->
+    <string name="themestore_iconpack_title">Paket ikona</string>
 </resources>

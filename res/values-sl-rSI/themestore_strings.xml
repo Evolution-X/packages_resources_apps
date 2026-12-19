@@ -153,4 +153,7 @@
 
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">Slog ikone WiFi</string>
+
+    <!-- Icon packs -->
+    <string name="themestore_iconpack_title">Paket ikon</string>
 </resources>

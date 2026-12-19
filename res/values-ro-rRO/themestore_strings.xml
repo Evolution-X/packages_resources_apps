@@ -151,4 +151,7 @@
 
     <!-- Wi-Fi icons -->
     <string name="themestore_wifi_title">Stil pictogramă WiFi</string>
+
+    <!-- Icon packs -->
+    <string name="themestore_iconpack_title">Pachet de pictograme</string>
 </resources>
