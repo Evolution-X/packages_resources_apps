@@ -156,4 +156,7 @@
 
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">Balíček ikon</string>
+
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">Animace nabíjení</string>
 </resources>

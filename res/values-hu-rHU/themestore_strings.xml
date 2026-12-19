@@ -152,4 +152,7 @@
 
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">Ikoncsomag</string>
+
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">Töltésanimáció</string>
 </resources>

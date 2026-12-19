@@ -156,4 +156,7 @@
 
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">Набор значков</string>
+
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">Анимация зарядки</string>
 </resources>

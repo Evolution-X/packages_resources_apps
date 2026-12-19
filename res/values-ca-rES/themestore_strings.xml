@@ -29,4 +29,7 @@
 
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">Paquet d\'icones</string>
+
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">Animació de càrrega</string>
 </resources>

@@ -152,4 +152,7 @@
 
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">İkon paketi</string>
+
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">Enerji doldurma animasiyası</string>
 </resources>

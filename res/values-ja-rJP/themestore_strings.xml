@@ -150,4 +150,7 @@
 
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">アイコンパック</string>
+
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">充電時のアニメーション</string>
 </resources>

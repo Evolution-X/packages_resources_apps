@@ -160,4 +160,7 @@
 
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">حزمة الأيقونات</string>
+
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">الرسوم المتحركة للشحن</string>
 </resources>

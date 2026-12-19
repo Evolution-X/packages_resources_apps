@@ -152,4 +152,7 @@
 
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">آئیکون پیک</string>
+
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">چارجنگ کی حرکات</string>
 </resources>

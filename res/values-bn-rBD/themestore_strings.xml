@@ -152,4 +152,7 @@
 
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">আইকন প্যাক</string>
+
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">চার্জিং অ্যানিমেশন</string>
 </resources>

@@ -150,4 +150,7 @@
 
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">Gói biểu tượng</string>
+
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">Hiệu ứng sạc</string>
 </resources>

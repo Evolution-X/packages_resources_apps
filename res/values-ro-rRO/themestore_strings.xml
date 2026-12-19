@@ -154,4 +154,7 @@
 
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">Pachet de pictograme</string>
+
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">Animație la încărcare</string>
 </resources>

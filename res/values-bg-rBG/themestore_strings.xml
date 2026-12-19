@@ -152,4 +152,7 @@
 
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">Пакет икони</string>
+
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">Анимация при зареждане</string>
 </resources>

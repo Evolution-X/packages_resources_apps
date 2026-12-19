@@ -192,4 +192,9 @@
     <string name="themestore_battery_title">Battery icon theme</string>
     <string name="themestore_battery_current">Current battery icon</string>
     <string name="themestore_battery_footer">Battery icon themes redraw the status bar battery icon. While one is applied, it replaces the battery style chosen in the status bar settings. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed theme to remove it.</string>
+
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">Charging animation</string>
+    <string name="themestore_charging_current">Current charging animation</string>
+    <string name="themestore_charging_footer">Charging animations play when the device is plugged in. They come from crDroid\'s theme repository: install one right away, or download it to install later without a connection. Touch and hold an installed animation to remove it.</string>
 </resources>

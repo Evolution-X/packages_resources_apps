@@ -29,4 +29,7 @@
 
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">படவுருத் தொகுப்பு</string>
+
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">Charging animation</string>
 </resources>

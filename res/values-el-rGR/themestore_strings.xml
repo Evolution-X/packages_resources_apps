@@ -152,4 +152,7 @@
 
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">Πακέτο εικονιδίων</string>
+
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">Γραφικά φόρτισης</string>
 </resources>

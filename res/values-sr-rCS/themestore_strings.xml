@@ -154,4 +154,7 @@
 
     <!-- Icon packs -->
     <string name="themestore_iconpack_title">Paket ikona</string>
+
+    <!-- Charging animations -->
+    <string name="themestore_charging_title">Animacija punjenja</string>
 </resources>
