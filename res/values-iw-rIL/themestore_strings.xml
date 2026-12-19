@@ -148,4 +148,7 @@
 
     <!-- Signal icons -->
     <string name="themestore_signal_title">סגנון סמל התקשורת</string>
+
+    <!-- Wi-Fi icons -->
+    <string name="themestore_wifi_title">סגנון סמל WiFi</string>
 </resources>

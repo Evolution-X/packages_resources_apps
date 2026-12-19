@@ -146,4 +146,7 @@
 
     <!-- Signal icons -->
     <string name="themestore_signal_title">سگنل آیکن کی شکل</string>
+
+    <!-- Wi-Fi icons -->
+    <string name="themestore_wifi_title">WiFi آیکن کی شکل</string>
 </resources>

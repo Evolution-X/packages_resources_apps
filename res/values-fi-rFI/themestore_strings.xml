@@ -146,4 +146,7 @@
 
     <!-- Signal icons -->
     <string name="themestore_signal_title">Signaalin kuvakkeen tyyli</string>
+
+    <!-- Wi-Fi icons -->
+    <string name="themestore_wifi_title">WiFi-kuvakkeen tyyli</string>
 </resources>

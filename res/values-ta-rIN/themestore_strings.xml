@@ -23,4 +23,7 @@
 
     <!-- Signal icons -->
     <string name="themestore_signal_title">Signal icon style</string>
+
+    <!-- Wi-Fi icons -->
+    <string name="themestore_wifi_title">WiFi icon style</string>
 </resources>

@@ -154,4 +154,7 @@
 
     <!-- Signal icons -->
     <string name="themestore_signal_title">نمط إشارة الشبكة</string>
+
+    <!-- Wi-Fi icons -->
+    <string name="themestore_wifi_title">نمط أيقونة WiFi</string>
 </resources>

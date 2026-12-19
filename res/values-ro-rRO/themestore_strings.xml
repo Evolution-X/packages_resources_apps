@@ -148,4 +148,7 @@
 
     <!-- Signal icons -->
     <string name="themestore_signal_title">Stil pictogramă semnal</string>
+
+    <!-- Wi-Fi icons -->
+    <string name="themestore_wifi_title">Stil pictogramă WiFi</string>
 </resources>

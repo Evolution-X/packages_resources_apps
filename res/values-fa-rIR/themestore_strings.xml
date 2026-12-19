@@ -146,4 +146,7 @@
 
     <!-- Signal icons -->
     <string name="themestore_signal_title">سبک آیکون آنتن</string>
+
+    <!-- Wi-Fi icons -->
+    <string name="themestore_wifi_title">سبک آیکون وایفای</string>
 </resources>

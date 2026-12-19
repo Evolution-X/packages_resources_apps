@@ -148,4 +148,7 @@
 
     <!-- Signal icons -->
     <string name="themestore_signal_title">Izgled ikone signala</string>
+
+    <!-- Wi-Fi icons -->
+    <string name="themestore_wifi_title">Izgled ikone WiFi signala</string>
 </resources>

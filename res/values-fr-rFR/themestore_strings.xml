@@ -146,4 +146,7 @@
 
     <!-- Signal icons -->
     <string name="themestore_signal_title">Style de l\'icône réseau</string>
+
+    <!-- Wi-Fi icons -->
+    <string name="themestore_wifi_title">Style de l\'icône Wifi</string>
 </resources>

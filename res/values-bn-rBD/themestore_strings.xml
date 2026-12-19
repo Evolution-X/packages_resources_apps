@@ -146,4 +146,7 @@
 
     <!-- Signal icons -->
     <string name="themestore_signal_title">সিগন্যাল আইকন স্টাইল</string>
+
+    <!-- Wi-Fi icons -->
+    <string name="themestore_wifi_title">ওয়াই ফাই আইকন স্টাইল</string>
 </resources>

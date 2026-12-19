@@ -150,4 +150,7 @@
 
     <!-- Signal icons -->
     <string name="themestore_signal_title">Styl ikony signálu</string>
+
+    <!-- Wi-Fi icons -->
+    <string name="themestore_wifi_title">Styl ikony Wi‑Fi</string>
 </resources>
