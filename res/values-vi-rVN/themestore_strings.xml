@@ -141,4 +141,7 @@
     <string name="themestore_color_picker_hex_invalid">Nhập mã màu hex hợp lệ</string>
     <string name="themestore_color_picker_presets">Màu có sẵn</string>
     <string name="themestore_color_picker_reset">Đặt lại về mặc định</string>
+
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">Kiểu biểu tượng tín hiệu</string>
 </resources>

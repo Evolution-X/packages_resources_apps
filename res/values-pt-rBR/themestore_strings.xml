@@ -143,4 +143,7 @@
     <string name="themestore_color_picker_hex_invalid">Digite uma cor hexadecimal válida</string>
     <string name="themestore_color_picker_presets">Predefinições</string>
     <string name="themestore_color_picker_reset">Restaurar para Padrão</string>
+
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">Estilo do ícone de rede</string>
 </resources>

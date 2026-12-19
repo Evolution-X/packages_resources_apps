@@ -143,4 +143,7 @@
     <string name="themestore_color_picker_hex_invalid">Geçerli bir hex kodu girin</string>
     <string name="themestore_color_picker_presets">Önayarlar</string>
     <string name="themestore_color_picker_reset">Varsayılana sıfırla</string>
+
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">Sinyal simgesi stili</string>
 </resources>

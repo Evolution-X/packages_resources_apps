@@ -141,4 +141,7 @@
     <string name="themestore_color_picker_hex_invalid">有効な16進数の色を入力してください</string>
     <string name="themestore_color_picker_presets">プリセット</string>
     <string name="themestore_color_picker_reset">デフォルトにリセット</string>
+
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">電波アイコンのスタイル</string>
 </resources>

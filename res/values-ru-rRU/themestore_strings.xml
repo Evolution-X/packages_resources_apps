@@ -147,4 +147,7 @@
     <string name="themestore_color_picker_hex_invalid">Введите правильный шестнадцатеричный цвет</string>
     <string name="themestore_color_picker_presets">Шаблоны</string>
     <string name="themestore_color_picker_reset">По умолчанию</string>
+
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">Стиль индикатора сигнала</string>
 </resources>

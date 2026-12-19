@@ -147,4 +147,7 @@
     <string name="themestore_color_picker_hex_invalid">Zadejte platnou hex barvu</string>
     <string name="themestore_color_picker_presets">Předvolby</string>
     <string name="themestore_color_picker_reset">Obnovit výchozí</string>
+
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">Styl ikony signálu</string>
 </resources>

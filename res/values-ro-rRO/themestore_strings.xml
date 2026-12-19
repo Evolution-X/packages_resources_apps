@@ -145,4 +145,7 @@
     <string name="themestore_color_picker_hex_invalid">Introduceți o culoare hexazecimală validă</string>
     <string name="themestore_color_picker_presets">Presetări</string>
     <string name="themestore_color_picker_reset">Resetare la valori implicite</string>
+
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">Stil pictogramă semnal</string>
 </resources>

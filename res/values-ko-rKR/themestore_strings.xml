@@ -141,4 +141,7 @@
     <string name="themestore_color_picker_hex_invalid">유효한 헥스 코드를 입력하세요</string>
     <string name="themestore_color_picker_presets">프리셋</string>
     <string name="themestore_color_picker_reset">기본값으로 되돌리기</string>
+
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">신호 아이콘 스타일</string>
 </resources>

@@ -143,4 +143,7 @@
     <string name="themestore_color_picker_hex_invalid">Entrez une couleur hexadécimale valide</string>
     <string name="themestore_color_picker_presets">Préréglages</string>
     <string name="themestore_color_picker_reset">Réinitialiser</string>
+
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">Style de l\'icône réseau</string>
 </resources>

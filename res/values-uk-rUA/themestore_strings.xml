@@ -147,4 +147,7 @@
     <string name="themestore_color_picker_hex_invalid">Введіть допустимий шістнадцятковий колір</string>
     <string name="themestore_color_picker_presets">Шаблони</string>
     <string name="themestore_color_picker_reset">Відновити налаштування за умовчанням</string>
+
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">Стиль значка сигналу</string>
 </resources>

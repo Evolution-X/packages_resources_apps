@@ -20,4 +20,7 @@
     <string name="themestore_clock_aod_anim_title">Custom clock AOD animation</string>
     <string name="themestore_clock_aod_anim_summary">Set AOD animation for custom clock style</string>
     <string name="themestore_clock_footer">Custom clock style replaces AOSP clock styles with custom clocks. Smartspace will be disabled. You can enable and use custom weather instead.</string>
+
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">Signal icon style</string>
 </resources>

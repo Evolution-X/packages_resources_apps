@@ -143,4 +143,7 @@
     <string name="themestore_color_picker_hex_invalid">یک رنگ هگز معتبر وارد کنید</string>
     <string name="themestore_color_picker_presets">پیش‌تنظیم‌ها</string>
     <string name="themestore_color_picker_reset">بازنشانی به پیش‌فرض</string>
+
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">سبک آیکون آنتن</string>
 </resources>

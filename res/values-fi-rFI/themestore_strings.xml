@@ -143,4 +143,7 @@
     <string name="themestore_color_picker_hex_invalid">Anna kelvollinen hex väri</string>
     <string name="themestore_color_picker_presets">Esiasetukset</string>
     <string name="themestore_color_picker_reset">Palauta oletusasetukset</string>
+
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">Signaalin kuvakkeen tyyli</string>
 </resources>

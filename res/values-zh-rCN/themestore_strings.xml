@@ -141,4 +141,7 @@
     <string name="themestore_color_picker_hex_invalid">请输入有效的十六进制颜色代码</string>
     <string name="themestore_color_picker_presets">预设</string>
     <string name="themestore_color_picker_reset">恢复默认</string>
+
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">信号图标样式</string>
 </resources>

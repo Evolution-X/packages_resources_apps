@@ -143,4 +143,7 @@
     <string name="themestore_color_picker_hex_invalid">Enter a valid hex color</string>
     <string name="themestore_color_picker_presets">Presets</string>
     <string name="themestore_color_picker_reset">Reset to default</string>
+
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">Ikonstil för signal</string>
 </resources>

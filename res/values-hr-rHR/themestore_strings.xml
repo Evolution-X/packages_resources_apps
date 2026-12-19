@@ -145,4 +145,7 @@
     <string name="themestore_color_picker_hex_invalid">Unesite valjanu heksadecimalnu boju</string>
     <string name="themestore_color_picker_presets">Predlošci</string>
     <string name="themestore_color_picker_reset">Vrati na zadano</string>
+
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">Stil ikone signala</string>
 </resources>

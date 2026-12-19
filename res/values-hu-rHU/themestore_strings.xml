@@ -143,4 +143,7 @@
     <string name="themestore_color_picker_hex_invalid">Valós hexadecimális színt adjon meg</string>
     <string name="themestore_color_picker_presets">Előre beállítottak</string>
     <string name="themestore_color_picker_reset">Visszaállítás alaphelyzetbe</string>
+
+    <!-- Signal icons -->
+    <string name="themestore_signal_title">Térerőkijelzési-stílus</string>
 </resources>
