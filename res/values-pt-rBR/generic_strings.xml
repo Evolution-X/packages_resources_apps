@@ -49,4 +49,8 @@
     <string name="generic_reboot_now">Reboot now</string>
     <string name="generic_restart_systemui">Reiniciar a interface do sistema</string>
     <string name="generic_systemui_restarting">Reiniciando a Interface do Sistema para aplicar as alterações...</string>
+    <string name="generic_apply">Aplicar</string>
+    <string name="generic_select">Selecione</string>
+    <string name="generic_accent_color">Cor de destaque</string>
+    <string name="generic_custom_color">Cor personalizada</string>
 </resources>

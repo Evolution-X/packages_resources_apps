@@ -49,4 +49,8 @@
     <string name="generic_reboot_now">Restartovat nyní</string>
     <string name="generic_restart_systemui">Restart SystemUI</string>
     <string name="generic_systemui_restarting">Restartuje se SystemUI, aby se projevily změny…</string>
+    <string name="generic_apply">Použít</string>
+    <string name="generic_select">Vybrat</string>
+    <string name="generic_accent_color">Doplňková barva</string>
+    <string name="generic_custom_color">Vlastní barva</string>
 </resources>

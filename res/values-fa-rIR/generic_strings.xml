@@ -49,4 +49,8 @@
     <string name="generic_reboot_now">همین الان</string>
     <string name="generic_restart_systemui">راه‌اندازی مجدد رابط سیستم</string>
     <string name="generic_systemui_restarting">راه‌اندازی مجدد رابط سیستم برای اعمال تغییرات...</string>
+    <string name="generic_apply">اعمال</string>
+    <string name="generic_select">انتخاب</string>
+    <string name="generic_accent_color">رنگ تاکیدی</string>
+    <string name="generic_custom_color">رنگ سفارشی</string>
 </resources>

@@ -49,4 +49,8 @@
     <string name="generic_reboot_now">Reboot now</string>
     <string name="generic_restart_systemui">Restart SystemUI</string>
     <string name="generic_systemui_restarting">Restarting SystemUI to apply changes...</string>
+    <string name="generic_apply">Anvend</string>
+    <string name="generic_select">Vælg</string>
+    <string name="generic_accent_color">Markeringsfarve</string>
+    <string name="generic_custom_color">Tilpasset farve</string>
 </resources>

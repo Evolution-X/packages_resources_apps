@@ -49,4 +49,8 @@
     <string name="generic_reboot_now">Jetzt neu starten</string>
     <string name="generic_restart_systemui">Restart SystemUI</string>
     <string name="generic_systemui_restarting">System-UI wird neu gestartet, um Änderungen anzuwenden …</string>
+    <string name="generic_apply">Anwenden</string>
+    <string name="generic_select">Auswählen</string>
+    <string name="generic_accent_color">Akzentfarbe</string>
+    <string name="generic_custom_color">Benutzerdefinierte Farbe</string>
 </resources>

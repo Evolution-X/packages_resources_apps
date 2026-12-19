@@ -121,4 +121,28 @@
     <string name="themestore_emoji_error_invalid_file">Acest fișier nu este un font emoji pe care îl poate folosi sistemul. Alegeți un font .ttf de până la 128 MB care conține culori emoji.</string>
     <string name="themestore_emoji_error_not_installed">Instalați mai întâi un font personalizat pentru emoji-uri.</string>
     <string name="themestore_emoji_error_generic">Emoji-ul nu a putut fi schimbat (eroare %1$d)</string>
+    <!-- Clock style -->
+    <string name="themestore_clock_title">Stil de ceas personalizat</string>
+    <string name="themestore_clock_swipe_hint">Glisați la stânga sau la dreapta pentru a previzualiza stilurile ceasului</string>
+    <string name="themestore_clock_browse_all">Răsfoiți toate ceasurile</string>
+    <string name="themestore_clock_applied"><xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g> aplicat</string>
+    <string name="themestore_clock_font_title">Stil font ceas</string>
+    <string name="themestore_clock_color_mode_title">Mod culoare ceas personalizat</string>
+    <string name="themestore_clock_opacity_title">Opacitate ceas personalizată</string>
+    <string name="themestore_clock_opacity_summary">Reglaţi transparenţa stilului de ceas personalizat</string>
+    <string name="themestore_clock_size_title">Dimensiune ceas</string>
+    <string name="themestore_clock_size_summary">Scalează ceasul ecranului de blocare</string>
+    <string name="themestore_clock_dynamic_size_title">Dimensiune ceas dinamic</string>
+    <string name="themestore_clock_dynamic_size_summary">Mărește ceasul atunci când nu există notificări sau fișiere media pe ecranul de blocare. Stilurile foarte mari își păstrează dimensiunea</string>
+    <string name="themestore_clock_margin_top_title">Înălțime ceas personalizată</string>
+    <string name="themestore_clock_margin_top_summary">Reglaţi înălţimea stilului ceasului personalizat</string>
+    <string name="themestore_clock_aod_anim_title">Animație AOD personalizată</string>
+    <string name="themestore_clock_aod_anim_summary">Setați animația AOD pentru stilul de ceas personalizat</string>
+    <string name="themestore_clock_footer">Stilul ceasului personalizat înlocuiește stilurile AOSP cu ceasuri personalizate. Smartspace va fi dezactivat. Poți activa și folosi condiții meteo personalizate.</string>
+    <!-- Color picker -->
+    <string name="themestore_color_picker_title">Selectare culoare</string>
+    <string name="themestore_color_picker_hex_rgb">Hex (#RRGGBB)</string>
+    <string name="themestore_color_picker_hex_invalid">Introduceți o culoare hexazecimală validă</string>
+    <string name="themestore_color_picker_presets">Presetări</string>
+    <string name="themestore_color_picker_reset">Resetare la valori implicite</string>
 </resources>

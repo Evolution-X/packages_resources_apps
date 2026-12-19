@@ -123,4 +123,28 @@
     <string name="themestore_emoji_error_invalid_file">This file isn\'t an emoji font the system can use. Choose a .ttf font of up to 128 MB that contains color emoji.</string>
     <string name="themestore_emoji_error_not_installed">Install a custom emoji font first.</string>
     <string name="themestore_emoji_error_generic">Couldn\'t change the emoji (error %1$d)</string>
+    <!-- Clock style -->
+    <string name="themestore_clock_title">Користувацький стиль годинника</string>
+    <string name="themestore_clock_swipe_hint">Проведіть вліво або вправо, щоб переглянути стиль годинника</string>
+    <string name="themestore_clock_browse_all">Browse All Clocks</string>
+    <string name="themestore_clock_applied"><xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g> applied</string>
+    <string name="themestore_clock_font_title">Стиль шрифту годинника</string>
+    <string name="themestore_clock_color_mode_title">Користувацький режим кольору годинника</string>
+    <string name="themestore_clock_opacity_title">Налаштування непрозорості годинника</string>
+    <string name="themestore_clock_opacity_summary">Налаштування прозорості стилю годинника</string>
+    <string name="themestore_clock_size_title">Розмір годинника</string>
+    <string name="themestore_clock_size_summary">Масштабувати годинник на екрані блокування</string>
+    <string name="themestore_clock_dynamic_size_title">Dynamic clock size</string>
+    <string name="themestore_clock_dynamic_size_summary">Enlarge the clock when there are no notifications or media on the lock screen. Very large clock styles keep their size</string>
+    <string name="themestore_clock_margin_top_title">Користувацька висота годинника</string>
+    <string name="themestore_clock_margin_top_summary">Регулювати висоту стилю годинника</string>
+    <string name="themestore_clock_aod_anim_title">Користувацька анімація годинника AOD</string>
+    <string name="themestore_clock_aod_anim_summary">Встановіть AOD анімацію для користувацького стилю годинника</string>
+    <string name="themestore_clock_footer">Користувацький стиль годинника замінює стилі годинника AOSP на користувальницькі clocks. Smartspace буде вимкнено. Ви можете включити і використовувати користувальницькі погоду.</string>
+    <!-- Color picker -->
+    <string name="themestore_color_picker_title">Вибір кольору</string>
+    <string name="themestore_color_picker_hex_rgb">Hex (#RRGGBB)</string>
+    <string name="themestore_color_picker_hex_invalid">Введіть допустимий шістнадцятковий колір</string>
+    <string name="themestore_color_picker_presets">Шаблони</string>
+    <string name="themestore_color_picker_reset">Відновити налаштування за умовчанням</string>
 </resources>

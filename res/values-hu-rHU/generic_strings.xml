@@ -49,4 +49,8 @@
     <string name="generic_reboot_now">Újraindítás most</string>
     <string name="generic_restart_systemui">Rendszer újraindítása</string>
     <string name="generic_systemui_restarting">Rendszerfelület-újraindítás a változások életbe léptetéséhez...</string>
+    <string name="generic_apply">Alkalmazás</string>
+    <string name="generic_select">Kiválasztás</string>
+    <string name="generic_accent_color">Kiemelőszín</string>
+    <string name="generic_custom_color">Egyéni szín</string>
 </resources>

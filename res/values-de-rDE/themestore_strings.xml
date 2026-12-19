@@ -119,4 +119,28 @@
     <string name="themestore_emoji_error_invalid_file">This file isn\'t an emoji font the system can use. Choose a .ttf font of up to 128 MB that contains color emoji.</string>
     <string name="themestore_emoji_error_not_installed">Install a custom emoji font first.</string>
     <string name="themestore_emoji_error_generic">Couldn\'t change the emoji (error %1$d)</string>
+    <!-- Clock style -->
+    <string name="themestore_clock_title">Benutzerdefinierter Uhrenstil</string>
+    <string name="themestore_clock_swipe_hint">Nach links oder rechts wischen für Uhrenstilvorschau</string>
+    <string name="themestore_clock_browse_all">Browse All Clocks</string>
+    <string name="themestore_clock_applied"><xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g> applied</string>
+    <string name="themestore_clock_font_title">Schriftstil der Uhr</string>
+    <string name="themestore_clock_color_mode_title">Benutzerdefinierter Uhr-Farbmodus</string>
+    <string name="themestore_clock_opacity_title">Benutzerdefinierte Uhr-Transparenz</string>
+    <string name="themestore_clock_opacity_summary">Anpassen der Transparenz des benutzerdefinierten Uhrenstils</string>
+    <string name="themestore_clock_size_title">Größe der Uhranzeige</string>
+    <string name="themestore_clock_size_summary">Skalieren der Sperrbildschirmuhr</string>
+    <string name="themestore_clock_dynamic_size_title">Dynamic clock size</string>
+    <string name="themestore_clock_dynamic_size_summary">Enlarge the clock when there are no notifications or media on the lock screen. Very large clock styles keep their size</string>
+    <string name="themestore_clock_margin_top_title">Benutzerdefinierte Uhr-Höhe</string>
+    <string name="themestore_clock_margin_top_summary">Anpassen der Höhe des benutzerdefinierten Uhrenstils</string>
+    <string name="themestore_clock_aod_anim_title">Benutzerdefinierte Animation für Inaktivitätsdisplay-Uhr</string>
+    <string name="themestore_clock_aod_anim_summary">Inaktivitätsdisplay-Animation für benutzerdefinierten Uhrstil festlegen</string>
+    <string name="themestore_clock_footer">Beim benutzerdefinierten Uhrenstil werden AOSP-Uhrenstile durch anpassbare Stile ersetzt, wobei Smartspace deaktiviert wird. Stattdessen kann benutzerdefiniertes Wetter verwendet werden.</string>
+    <!-- Color picker -->
+    <string name="themestore_color_picker_title">Farbe wählen</string>
+    <string name="themestore_color_picker_hex_rgb">Hex (#RRGGBB)</string>
+    <string name="themestore_color_picker_hex_invalid">Gültige Hex-Farbe eingeben</string>
+    <string name="themestore_color_picker_presets">Voreinstellungen</string>
+    <string name="themestore_color_picker_reset">Auf Standard zurücksetzen</string>
 </resources>

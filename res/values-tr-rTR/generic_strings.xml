@@ -49,4 +49,8 @@
     <string name="generic_reboot_now">Şimdi yeniden başlat</string>
     <string name="generic_restart_systemui">Sistem Arayüzünü yeniden başlat</string>
     <string name="generic_systemui_restarting">Değişiklikleri uygulamak için sistem arayüzü yeniden başlatılıyor...</string>
+    <string name="generic_apply">Uygula</string>
+    <string name="generic_select">Seç</string>
+    <string name="generic_accent_color">Vurgu rengi</string>
+    <string name="generic_custom_color">Özel renk</string>
 </resources>

@@ -123,4 +123,28 @@
     <string name="themestore_emoji_error_invalid_file">Этот файл не является шрифтом эмоций, который может использовать система. Выберите шрифт в формате .ttf размером до 128 МБ, содержащий цветные эмоции.</string>
     <string name="themestore_emoji_error_not_installed">Сначала установите свой шрифт эмоций.</string>
     <string name="themestore_emoji_error_generic">Не удалось изменить эмоции (ошибка %1$d)</string>
+    <!-- Clock style -->
+    <string name="themestore_clock_title">Свой стиль часов</string>
+    <string name="themestore_clock_swipe_hint">Смахните влево или вправо для просмотра стиля часов</string>
+    <string name="themestore_clock_browse_all">Просмотреть все часы</string>
+    <string name="themestore_clock_applied">Используется <xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g></string>
+    <string name="themestore_clock_font_title">Шрифт часов</string>
+    <string name="themestore_clock_color_mode_title">Цветовой режим часов</string>
+    <string name="themestore_clock_opacity_title">Прозрачность часов</string>
+    <string name="themestore_clock_opacity_summary">Настройка прозрачности выбранного стиля часов</string>
+    <string name="themestore_clock_size_title">Размер часов</string>
+    <string name="themestore_clock_size_summary">Масштабирование часов экрана блокировки</string>
+    <string name="themestore_clock_dynamic_size_title">Динамический размер часов</string>
+    <string name="themestore_clock_dynamic_size_summary">Увеличивать часы, когда на экране блокировки нет уведомлений или медиа. Стили часов очень крупного размера сохраняют свой размер</string>
+    <string name="themestore_clock_margin_top_title">Отступ от верхнего края</string>
+    <string name="themestore_clock_margin_top_summary">Регулировка положения выбранных часов от верхнего края</string>
+    <string name="themestore_clock_aod_anim_title">Анимация часов всегда включенного экрана</string>
+    <string name="themestore_clock_aod_anim_summary">Установить анимацию всегда включенного экрана для своего стиля часов</string>
+    <string name="themestore_clock_footer">Выбранный стиль часов заменит стиль часов AOSP. «Умное пространство» будет отключено. Вы можете включить и использовать службу погоды.</string>
+    <!-- Color picker -->
+    <string name="themestore_color_picker_title">Выберите цвет</string>
+    <string name="themestore_color_picker_hex_rgb">Hex (#RRGGBB)</string>
+    <string name="themestore_color_picker_hex_invalid">Введите правильный шестнадцатеричный цвет</string>
+    <string name="themestore_color_picker_presets">Шаблоны</string>
+    <string name="themestore_color_picker_reset">По умолчанию</string>
 </resources>

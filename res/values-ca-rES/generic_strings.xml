@@ -36,4 +36,8 @@
     <string name="generic_close">Close</string>
     <string name="generic_clear_search">Clear search</string>
     <string name="generic_systemui_restarting">Restarting SystemUI to apply changes...</string>
+    <string name="generic_apply">Apply</string>
+    <string name="generic_default">Per defecte</string>
+    <string name="generic_accent_color">Color d\'èmfasi</string>
+    <string name="generic_custom_color">Color personalitzat</string>
 </resources>

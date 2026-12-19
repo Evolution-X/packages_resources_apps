@@ -119,4 +119,28 @@
     <string name="themestore_emoji_error_invalid_file">This file isn\'t an emoji font the system can use. Choose a .ttf font of up to 128 MB that contains color emoji.</string>
     <string name="themestore_emoji_error_not_installed">Install a custom emoji font first.</string>
     <string name="themestore_emoji_error_generic">Couldn\'t change the emoji (error %1$d)</string>
+    <!-- Clock style -->
+    <string name="themestore_clock_title">Персонализиран стил на часовник</string>
+    <string name="themestore_clock_swipe_hint">Плъзнете наляво или надясно, за да прегледате стиловете на часовника</string>
+    <string name="themestore_clock_browse_all">Browse All Clocks</string>
+    <string name="themestore_clock_applied"><xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g> applied</string>
+    <string name="themestore_clock_font_title">Стил на шрифта на часовник</string>
+    <string name="themestore_clock_color_mode_title">Персонализиран цветен режим на часовника</string>
+    <string name="themestore_clock_opacity_title">Персонализирана непрозрачност на часовника</string>
+    <string name="themestore_clock_opacity_summary">Регулирайте прозрачността на персонализирания стил на часовника</string>
+    <string name="themestore_clock_size_title">Размер на часовника</string>
+    <string name="themestore_clock_size_summary">Разшири часовника при заключен екран</string>
+    <string name="themestore_clock_dynamic_size_title">Dynamic clock size</string>
+    <string name="themestore_clock_dynamic_size_summary">Enlarge the clock when there are no notifications or media on the lock screen. Very large clock styles keep their size</string>
+    <string name="themestore_clock_margin_top_title">Персонализирана височина на часовника</string>
+    <string name="themestore_clock_margin_top_summary">Регулирайте височината на персонализирания стил на часовника</string>
+    <string name="themestore_clock_aod_anim_title">Собствена анимация при часовника в AOD</string>
+    <string name="themestore_clock_aod_anim_summary">Избрери анимация за персонализираният часовник в AOD</string>
+    <string name="themestore_clock_footer">Персонализираният стил на часовник заменя стиловете на часовник на AOSP с персонализирани часовници. Smartspace ще бъде деактивиран. Вместо това можете да активирате и използвате персонализирано време.</string>
+    <!-- Color picker -->
+    <string name="themestore_color_picker_title">Select color</string>
+    <string name="themestore_color_picker_hex_rgb">Hex (#RRGGBB)</string>
+    <string name="themestore_color_picker_hex_invalid">Enter a valid hex color</string>
+    <string name="themestore_color_picker_presets">Presets</string>
+    <string name="themestore_color_picker_reset">Reset to default</string>
 </resources>

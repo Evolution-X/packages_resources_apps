@@ -123,4 +123,28 @@
     <string name="themestore_emoji_error_invalid_file">Ten plik nie jest czcionką emotikony, z której może korzystać system. Wybierz czcionkę w formacie .ttf o rozmiarze nieprzekraczającym 128 MB, zawierającą kolorowe emotikony.</string>
     <string name="themestore_emoji_error_not_installed">Zainstaluj najpierw własną czcionkę emotikon.</string>
     <string name="themestore_emoji_error_generic">Nie udało się zmienić emotikonów (błąd %1$d)</string>
+    <!-- Clock style -->
+    <string name="themestore_clock_title">Własny styl zegara</string>
+    <string name="themestore_clock_swipe_hint">Przesuń palcem w lewo lub w prawo, aby wyświetlić podgląd stylów zegara</string>
+    <string name="themestore_clock_browse_all">Przeglądaj wszystkie zegary</string>
+    <string name="themestore_clock_applied">Zastosowano <xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g></string>
+    <string name="themestore_clock_font_title">Styl czcionki zegara</string>
+    <string name="themestore_clock_color_mode_title">Własny tryb kolorów zegara</string>
+    <string name="themestore_clock_opacity_title">Własna przezroczystość zegara</string>
+    <string name="themestore_clock_opacity_summary">Dostosuj przezroczystość własnego stylu zegara</string>
+    <string name="themestore_clock_size_title">Rozmiar zegara</string>
+    <string name="themestore_clock_size_summary">Skaluj zegar ekranu blokady</string>
+    <string name="themestore_clock_dynamic_size_title">Dynamiczny rozmiar zegara</string>
+    <string name="themestore_clock_dynamic_size_summary">Powiększaj zegar, gdy na ekranie blokady nie ma żadnych powiadomień ani plików multimedialnych. Bardzo duże style zegara zachowują swój rozmiar</string>
+    <string name="themestore_clock_margin_top_title">Własna wysokość zegara</string>
+    <string name="themestore_clock_margin_top_summary">Dostosuj wysokość własnego stylu zegara</string>
+    <string name="themestore_clock_aod_anim_title">Własna animacja zegara ekranu zawsze włączonego</string>
+    <string name="themestore_clock_aod_anim_summary">Ustaw animację w trybie ekran zawsze włączony dla własnego stylu zegara</string>
+    <string name="themestore_clock_footer">Ten styl zegara zastępuje style zegarów AOSP własnymi zegarami. Funkcja SmartSpace zostanie wyłączona. W zamian za to możesz włączyć i korzystać z własnej prognozy pogody.</string>
+    <!-- Color picker -->
+    <string name="themestore_color_picker_title">Wybierz kolor</string>
+    <string name="themestore_color_picker_hex_rgb">Hex (#RRGGBB)</string>
+    <string name="themestore_color_picker_hex_invalid">Wprowadź poprawny kolor szesnastkowy</string>
+    <string name="themestore_color_picker_presets">Szablony</string>
+    <string name="themestore_color_picker_reset">Przywróć domyślne</string>
 </resources>

@@ -49,4 +49,8 @@
     <string name="generic_reboot_now">Reboot now</string>
     <string name="generic_restart_systemui">Restart SystemUI</string>
     <string name="generic_systemui_restarting">Рестартиране на launcher-a за прилагане на промените...</string>
+    <string name="generic_apply">Приложи</string>
+    <string name="generic_select">Select</string>
+    <string name="generic_accent_color">Цвят на акцента</string>
+    <string name="generic_custom_color">Потребителски цвят</string>
 </resources>

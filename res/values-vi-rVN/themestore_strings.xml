@@ -117,4 +117,28 @@
     <string name="themestore_emoji_error_invalid_file">Hệ thống không dùng được phông emoji trong tệp này. Hãy chọn phông .ttf tối đa 128 MB có emoji màu.</string>
     <string name="themestore_emoji_error_not_installed">Trước tiên, hãy cài phông emoji tùy chỉnh.</string>
     <string name="themestore_emoji_error_generic">Không thể đổi emoji (lỗi %1$d)</string>
+    <!-- Clock style -->
+    <string name="themestore_clock_title">Tùy chỉnh kiểu đồng hồ</string>
+    <string name="themestore_clock_swipe_hint">Vuốt trái/phải để xem trước kiểu đồng hồ</string>
+    <string name="themestore_clock_browse_all">Xem mọi kiểu đồng hồ</string>
+    <string name="themestore_clock_applied">Đã áp dụng <xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g></string>
+    <string name="themestore_clock_font_title">Kiểu chữ đồng hồ</string>
+    <string name="themestore_clock_color_mode_title">Chế độ màu đồng hồ tùy chỉnh</string>
+    <string name="themestore_clock_opacity_title">Độ mờ đồng hồ tùy chỉnh</string>
+    <string name="themestore_clock_opacity_summary">Tùy chỉnh độ trong suốt của kiểu đồng hồ tùy chỉnh</string>
+    <string name="themestore_clock_size_title">Kích thước đồng hồ</string>
+    <string name="themestore_clock_size_summary">Điều chỉnh kích thước đồng hồ trên màn hình khóa</string>
+    <string name="themestore_clock_dynamic_size_title">Tự điều chỉnh cỡ đồng hồ</string>
+    <string name="themestore_clock_dynamic_size_summary">Phóng to đồng hồ khi màn hình khóa không có thông báo hay trình phát. Các kiểu đồng hồ rất lớn sẽ giữ nguyên kích thước.</string>
+    <string name="themestore_clock_margin_top_title">Chiều cao đồng hồ tùy chỉnh</string>
+    <string name="themestore_clock_margin_top_summary">Tùy chỉnh độ cao của kiểu đồng hồ tùy chỉnh</string>
+    <string name="themestore_clock_aod_anim_title">Hiệu ứng trên màn hình luôn bật</string>
+    <string name="themestore_clock_aod_anim_summary">Thiết lập hiệu ứng đồng hồ trên màn hình luôn bật</string>
+    <string name="themestore_clock_footer">Sẽ thay thế các kiểu đồng hồ mặc định bằng đồng hồ tùy chỉnh. Chức năng không gian thông minh sẽ bị tắt. Có thể sử dụng thời tiết tùy chỉnh để thay thế.</string>
+    <!-- Color picker -->
+    <string name="themestore_color_picker_title">Chọn màu</string>
+    <string name="themestore_color_picker_hex_rgb">Mã hex (#RRGGBB)</string>
+    <string name="themestore_color_picker_hex_invalid">Nhập mã màu hex hợp lệ</string>
+    <string name="themestore_color_picker_presets">Màu có sẵn</string>
+    <string name="themestore_color_picker_reset">Đặt lại về mặc định</string>
 </resources>

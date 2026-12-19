@@ -119,4 +119,28 @@
     <string name="themestore_emoji_error_invalid_file">Ez a fájl nem olyan emoji-típus, amelyet a rendszer használni tudna. Válasszon egy legfeljebb 128 MB méretű, színes hangulatjeleket tartalmazó .ttf betűtípust.</string>
     <string name="themestore_emoji_error_not_installed">Előbb telepítsen egy egyéni emoji-csomagot.</string>
     <string name="themestore_emoji_error_generic">Nem cserélhetőle az emoji ( %1$d hiba )</string>
+    <!-- Clock style -->
+    <string name="themestore_clock_title">Egyéni órastílus</string>
+    <string name="themestore_clock_swipe_hint">Csúsztassa balra vagy jobbra az órastílusok megtekintéséhez</string>
+    <string name="themestore_clock_browse_all">Nézelődés az összes Óra között</string>
+    <string name="themestore_clock_applied"><xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g> alkalmazva</string>
+    <string name="themestore_clock_font_title">Az Óra betűstílusa</string>
+    <string name="themestore_clock_color_mode_title">Az egyéni óra színmódja</string>
+    <string name="themestore_clock_opacity_title">Egyéni óra-áttetszőség</string>
+    <string name="themestore_clock_opacity_summary">Az egyéni órastílus átlátszóságának beállítása</string>
+    <string name="themestore_clock_size_title">Óraméret</string>
+    <string name="themestore_clock_size_summary">A záróképernyő órája méretezhető</string>
+    <string name="themestore_clock_dynamic_size_title">A dinamikus óra mérete</string>
+    <string name="themestore_clock_dynamic_size_summary">Az óra nagyítása, ha nincsenek értesítések vagy média a zárolási képernyőn. A különösen nagy órastílusok megtartják a méretüket</string>
+    <string name="themestore_clock_margin_top_title">Egyéni óramagasság</string>
+    <string name="themestore_clock_margin_top_summary">Az egyéni óramagasság beállítása</string>
+    <string name="themestore_clock_aod_anim_title">Egyéni \"Mindig bekapcsolva\" óraanimáció</string>
+    <string name="themestore_clock_aod_anim_summary">AOD animáció beállítása az egyéni órastílushoz</string>
+    <string name="themestore_clock_footer">Az egyéni órastílus az AOSP órastílusokat egyéni órákra cseréli. A Smartspace letiltásra kerül. Helyette engedélyezheti és használhatja az egyéni időjárás-előrejelzést.</string>
+    <!-- Color picker -->
+    <string name="themestore_color_picker_title">Színválasztás</string>
+    <string name="themestore_color_picker_hex_rgb">Hexadecimális (#RRGGBB)</string>
+    <string name="themestore_color_picker_hex_invalid">Valós hexadecimális színt adjon meg</string>
+    <string name="themestore_color_picker_presets">Előre beállítottak</string>
+    <string name="themestore_color_picker_reset">Visszaállítás alaphelyzetbe</string>
 </resources>

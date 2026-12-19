@@ -117,4 +117,28 @@
     <string name="themestore_emoji_error_invalid_file">该文件不是系统可用的表情字体，请选择不超过 128MB、包含彩色表情的 TTF 字体。</string>
     <string name="themestore_emoji_error_not_installed">请先安装自定义表情字体。</string>
     <string name="themestore_emoji_error_generic">无法更改表情（错误码 %1$d ）</string>
+    <!-- Clock style -->
+    <string name="themestore_clock_title">自定义时钟样式</string>
+    <string name="themestore_clock_swipe_hint">向左或向右滑动以预览时钟样式</string>
+    <string name="themestore_clock_browse_all">浏览全部时钟样式</string>
+    <string name="themestore_clock_applied"><xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g> 已应用</string>
+    <string name="themestore_clock_font_title">时钟字体样式</string>
+    <string name="themestore_clock_color_mode_title">自定义时钟颜色模式</string>
+    <string name="themestore_clock_opacity_title">自定义时钟不透明度</string>
+    <string name="themestore_clock_opacity_summary">调整自定义时钟样式的透明度</string>
+    <string name="themestore_clock_size_title">时钟大小</string>
+    <string name="themestore_clock_size_summary">调整锁屏时钟大小</string>
+    <string name="themestore_clock_dynamic_size_title">动态时钟尺寸</string>
+    <string name="themestore_clock_dynamic_size_summary">锁屏无通知、无媒体播放时放大时钟。超大时钟样式将保持原有尺寸</string>
+    <string name="themestore_clock_margin_top_title">自定义时钟高度</string>
+    <string name="themestore_clock_margin_top_summary">调整自定义时钟样式的高度</string>
+    <string name="themestore_clock_aod_anim_title">自定义时钟AOD动画</string>
+    <string name="themestore_clock_aod_anim_summary">设置自定义时钟样式的 AOD 动画</string>
+    <string name="themestore_clock_footer">自定义时钟样式将取代AOSP 原生样式。“一目了然”将被禁用。您可以使用自定义天气。</string>
+    <!-- Color picker -->
+    <string name="themestore_color_picker_title">选择颜色</string>
+    <string name="themestore_color_picker_hex_rgb">十六进制 (#RRGGBB)</string>
+    <string name="themestore_color_picker_hex_invalid">请输入有效的十六进制颜色代码</string>
+    <string name="themestore_color_picker_presets">预设</string>
+    <string name="themestore_color_picker_reset">恢复默认</string>
 </resources>

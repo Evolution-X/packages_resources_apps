@@ -36,4 +36,8 @@
     <string name="generic_close">Close</string>
     <string name="generic_clear_search">Clear search</string>
     <string name="generic_systemui_restarting">Restarting SystemUI to apply changes...</string>
+    <string name="generic_apply">Apply</string>
+    <string name="generic_default">இயல்புநிலை</string>
+    <string name="generic_accent_color">உச்சரிப்பு நிறம்</string>
+    <string name="generic_custom_color">தனிப்பயன் நிறம்</string>
 </resources>

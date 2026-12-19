@@ -49,4 +49,8 @@
     <string name="generic_reboot_now">Herstart nu</string>
     <string name="generic_restart_systemui">SystemUI herstarten</string>
     <string name="generic_systemui_restarting">SysteemUI opnieuw opstarten om wijzigingen toe te passen...</string>
+    <string name="generic_apply">Toepassen</string>
+    <string name="generic_select">Selecteer</string>
+    <string name="generic_accent_color">Accent kleur</string>
+    <string name="generic_custom_color">Aangepaste kleur</string>
 </resources>

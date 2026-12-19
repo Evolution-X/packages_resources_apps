@@ -119,4 +119,28 @@
     <string name="themestore_emoji_error_invalid_file">Este archivo no es una fuente de emojis compatible con el sistema. Seleccione una fuente .ttf de hasta 128 MB que contenga emojis a color.</string>
     <string name="themestore_emoji_error_not_installed">Instale primero una fuente de emojis personalizada.</string>
     <string name="themestore_emoji_error_generic">No se pudo cambiar los emojis (error %1$d)</string>
+    <!-- Clock style -->
+    <string name="themestore_clock_title">Estilo de reloj personalizado</string>
+    <string name="themestore_clock_swipe_hint">Desliza hacia la izquierda o derecha para previsualizar los estilos de reloj</string>
+    <string name="themestore_clock_browse_all">Explorar todos los relojes</string>
+    <string name="themestore_clock_applied"><xliff:g id="clock_name" example="Reloj OnePlus">%1$s</xliff:g> aplicado</string>
+    <string name="themestore_clock_font_title">Estilo de fuente del reloj</string>
+    <string name="themestore_clock_color_mode_title">Modo de color de reloj personalizado</string>
+    <string name="themestore_clock_opacity_title">Opacidad personalizada del reloj</string>
+    <string name="themestore_clock_opacity_summary">Ajustar la transparencia del estilo de reloj personalizado</string>
+    <string name="themestore_clock_size_title">Tamaño del reloj</string>
+    <string name="themestore_clock_size_summary">Escalar el reloj de la pantalla de bloqueo</string>
+    <string name="themestore_clock_dynamic_size_title">Tamaño dinámico del reloj</string>
+    <string name="themestore_clock_dynamic_size_summary">Aumenta el tamaño del reloj cuando no hay notificaciones ni contenido multimedia en la pantalla de bloqueo. Los estilos de reloj muy grandes mantienen su tamaño</string>
+    <string name="themestore_clock_margin_top_title">Altura personalizada del reloj</string>
+    <string name="themestore_clock_margin_top_summary">Ajustar la altura del estilo de reloj personalizado</string>
+    <string name="themestore_clock_aod_anim_title">Animación personalizada de reloj AOD</string>
+    <string name="themestore_clock_aod_anim_summary">Establecer animación AOD para estilo de reloj personalizado</string>
+    <string name="themestore_clock_footer">El estilo de reloj personalizado sustituye los estilos de reloj de AOSP por relojes personalizados. Smartspace quedará desactivado. En su lugar, puedes activar y utilizar el servicio de clima personalizado.</string>
+    <!-- Color picker -->
+    <string name="themestore_color_picker_title">Seleccionar color</string>
+    <string name="themestore_color_picker_hex_rgb">Hexadecimal (#RRGGBB)</string>
+    <string name="themestore_color_picker_hex_invalid">Introduzca un color hexadecimal válido</string>
+    <string name="themestore_color_picker_presets">Valores preestablecidos</string>
+    <string name="themestore_color_picker_reset">Restablecer valores predeterminados</string>
 </resources>

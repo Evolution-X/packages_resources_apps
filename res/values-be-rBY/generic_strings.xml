@@ -49,4 +49,8 @@
     <string name="generic_reboot_now">Reboot now</string>
     <string name="generic_restart_systemui">Restart SystemUI</string>
     <string name="generic_systemui_restarting">Перазапусціце інтэрфейс для прымянення змен...</string>
+    <string name="generic_apply">Прымяніць</string>
+    <string name="generic_select">Select</string>
+    <string name="generic_accent_color">Асноўны колер</string>
+    <string name="generic_custom_color">Свой колер</string>
 </resources>

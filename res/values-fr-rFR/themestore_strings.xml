@@ -119,4 +119,28 @@
     <string name="themestore_emoji_error_invalid_file">This file isn\'t an emoji font the system can use. Choose a .ttf font of up to 128 MB that contains color emoji.</string>
     <string name="themestore_emoji_error_not_installed">Install a custom emoji font first.</string>
     <string name="themestore_emoji_error_generic">Couldn\'t change the emoji (error %1$d)</string>
+    <!-- Clock style -->
+    <string name="themestore_clock_title">Style d\'horloge personnalisé</string>
+    <string name="themestore_clock_swipe_hint">Balayez vers la gauche ou la droite pour prévisualiser les styles d\'horloge</string>
+    <string name="themestore_clock_browse_all">Browse All Clocks</string>
+    <string name="themestore_clock_applied"><xliff:g id="clock_name" example="OnePlus Clock">%1$s</xliff:g> applied</string>
+    <string name="themestore_clock_font_title">Police de l\'horloge</string>
+    <string name="themestore_clock_color_mode_title">Couleur de l\'horloge personnalisée</string>
+    <string name="themestore_clock_opacity_title">Opacité de l\'horloge personnalisée</string>
+    <string name="themestore_clock_opacity_summary">Ajuster la transparence du style d\'horloge personnalisé</string>
+    <string name="themestore_clock_size_title">Taille de l’horloge</string>
+    <string name="themestore_clock_size_summary">Mettre à l\'échelle l\'horloge de l\'écran de verrouillage</string>
+    <string name="themestore_clock_dynamic_size_title">Dynamic clock size</string>
+    <string name="themestore_clock_dynamic_size_summary">Enlarge the clock when there are no notifications or media on the lock screen. Very large clock styles keep their size</string>
+    <string name="themestore_clock_margin_top_title">Hauteur d\'horloge personnalisée</string>
+    <string name="themestore_clock_margin_top_summary">Ajustez la hauteur du style d\'horloge personnalisé</string>
+    <string name="themestore_clock_aod_anim_title">Animation de l\'horloge AOD personnalisée</string>
+    <string name="themestore_clock_aod_anim_summary">Définir l\'animation AOD pour le style d\'horloge personnalisé</string>
+    <string name="themestore_clock_footer">Le style d\'horloge personnalisé remplace les styles d\'horloge AOSP par des horloges personnalisées. Smartspace sera désactivé. Vous pouvez activer et utiliser une météo personnalisée à la place.</string>
+    <!-- Color picker -->
+    <string name="themestore_color_picker_title">Choisir une couleur</string>
+    <string name="themestore_color_picker_hex_rgb">Hexadécimal (#RRGGBB)</string>
+    <string name="themestore_color_picker_hex_invalid">Entrez une couleur hexadécimale valide</string>
+    <string name="themestore_color_picker_presets">Préréglages</string>
+    <string name="themestore_color_picker_reset">Réinitialiser</string>
 </resources>

@@ -49,4 +49,8 @@
     <string name="generic_reboot_now">Ponovno pokreni sada</string>
     <string name="generic_restart_systemui">Ponovno pokreni SystemUI</string>
     <string name="generic_systemui_restarting">Ponovno pokretanje UI sustava radi primjene promjena...</string>
+    <string name="generic_apply">Primjeni</string>
+    <string name="generic_select">Odaberi</string>
+    <string name="generic_accent_color">Naglašena boja</string>
+    <string name="generic_custom_color">Prilagođena boja</string>
 </resources>

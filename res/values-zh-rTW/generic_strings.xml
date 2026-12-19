@@ -49,4 +49,8 @@
     <string name="generic_reboot_now">立即重新啟動</string>
     <string name="generic_restart_systemui">重新啟動 SystemUI</string>
     <string name="generic_systemui_restarting">正在重新啟動系統介面以套用變更...</string>
+    <string name="generic_apply">套用</string>
+    <string name="generic_select">選取</string>
+    <string name="generic_accent_color">主題顏色</string>
+    <string name="generic_custom_color">自訂顏色</string>
 </resources>

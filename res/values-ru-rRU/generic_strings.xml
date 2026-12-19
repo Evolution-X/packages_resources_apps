@@ -49,4 +49,8 @@
     <string name="generic_reboot_now">Перезагрузить</string>
     <string name="generic_restart_systemui">Перезапустить интерфейс</string>
     <string name="generic_systemui_restarting">Перезапуск интерфейса, для применения изменений...</string>
+    <string name="generic_apply">Применить</string>
+    <string name="generic_select">Выбрать</string>
+    <string name="generic_accent_color">Цветовой акцент</string>
+    <string name="generic_custom_color">Свой цвет</string>
 </resources>

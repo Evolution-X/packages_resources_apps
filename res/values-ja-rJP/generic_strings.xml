@@ -49,4 +49,8 @@
     <string name="generic_reboot_now">今すぐ再起動</string>
     <string name="generic_restart_systemui">システム UI を再起動</string>
     <string name="generic_systemui_restarting">システムUIを再起動して変更を適用しています...</string>
+    <string name="generic_apply">適用</string>
+    <string name="generic_select">選択</string>
+    <string name="generic_accent_color">アクセントカラー</string>
+    <string name="generic_custom_color">カスタムカラー</string>
 </resources>
